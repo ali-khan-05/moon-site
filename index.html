@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunar Habits: a habit tracker that fills the moon</title>
+<meta name="description" content="Lunar Habits is a calm habit tracker for iPhone. Every habit you log lights up the moon. Finish them all for a full moon.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cormorant-garamond-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+<a class="brand" href="#main"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M14 0A14 14 0 0 1 14 28A5.6 14 0 0 0 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg>Lunar Habits<span class="sr"> home</span></a>
+<nav aria-label="Main"><ul><li><a href="#features">Features</a></li><li><a href="#private">Privacy</a></li><li><a href="#questions">Questions</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1">
+<div class="hero wrap">
+<div class="hero-copy">
+<h1>Watch your day fill up.</h1>
+<p class="soft">Lunar Habits is a habit tracker for iPhone. Every habit you log lights up the moon. Finish them all for a full moon.</p>
+<div class="hero-links">
+<a class="pill" href="#features">See what it does</a>
+<!-- When the app is live, replace this line with your App Store link -->
+<span class="soft">Coming to the App Store</span>
+</div>
+</div>
+<div class="tonight" role="group" aria-label="Try it: log tonight’s habits">
+<div class="moonbox"><div class="glow"></div>
+<img src="assets/moon.webp" width="1440" height="1440" alt="The moon, 70% lit" fetchpriority="high">
+<svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 0A100 100 0 0 1 100 200A40 100 0 0 0 100 0Z" fill="#0D1016"/></svg>
+</div>
+<div class="status" role="status">
+<p class="phase">Waxing gibbous</p>
+<p class="count">3 of 5 complete</p>
+<p class="detail">70% of tonight · two habits to full moon</p>
+</div>
+<ul class="habits">
+<li><button type="button" data-target="20" data-step="5" data-done="10" data-unit="reps"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path class="small-dark" d="M14 0A14 14 0 0 1 14 28A0 14 0 0 0 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg><span><span class="sr verb">Log</span> <span class="name">Pushups</span><span class="detail">10 of 20 reps</span></span><span class="tick"><svg class="ring" viewBox="0 0 38 38" aria-hidden="true"><path class="on" d="M20.41 1.06A18 18 0 0 1 36.94 17.59"/><path class="on" d="M36.94 20.41A18 18 0 0 1 20.41 36.94"/><path d="M17.59 36.94A18 18 0 0 1 1.06 20.41"/><path d="M1.06 17.59A18 18 0 0 1 17.59 1.06"/></svg><svg class="plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li>
+<li><button type="button" class="done" data-target="30" data-step="10" data-done="30" data-unit="minutes"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path class="small-dark" d="M0 0" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="0"/></svg><span><span class="sr verb">Clear</span> <span class="name">Reading</span><span class="detail">30 of 30 minutes</span></span><span class="tick"><svg class="ring" viewBox="0 0 38 38" aria-hidden="true"><path class="on" d="M20.41 1.06A18 18 0 0 1 35.25 26.75"/><path class="on" d="M33.83 29.20A18 18 0 0 1 4.17 29.20"/><path class="on" d="M2.75 26.75A18 18 0 0 1 17.59 1.06"/></svg><svg class="plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li>
+<li><button type="button" class="done" data-target="8" data-step="1" data-done="8" data-unit="glasses"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path class="small-dark" d="M0 0" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="0"/></svg><span><span class="sr verb">Clear</span> <span class="name">Water</span><span class="detail">8 of 8 glasses</span></span><span class="tick"><svg class="ring" viewBox="0 0 38 38" aria-hidden="true"><path class="on" d="M20.41 1.06A18 18 0 0 1 30.69 5.31"/><path class="on" d="M32.69 7.31A18 18 0 0 1 36.94 17.59"/><path class="on" d="M36.94 20.41A18 18 0 0 1 32.69 30.69"/><path class="on" d="M30.69 32.69A18 18 0 0 1 20.41 36.94"/><path class="on" d="M17.59 36.94A18 18 0 0 1 7.31 32.69"/><path class="on" d="M5.31 30.69A18 18 0 0 1 1.06 20.41"/><path class="on" d="M1.06 17.59A18 18 0 0 1 5.31 7.31"/><path class="on" d="M7.31 5.31A18 18 0 0 1 17.59 1.06"/></svg><svg class="plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li>
+<li><button type="button" class="done" data-target="10" data-step="10" data-done="10" data-unit="minutes"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path class="small-dark" d="M0 0" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="0"/></svg><span><span class="sr verb">Clear</span> <span class="name">Meditate</span><span class="detail">10 of 10 minutes</span></span><span class="tick"><svg class="ring" viewBox="0 0 38 38" aria-hidden="true"><path class="on" d="M19 1A18 18 0 1 1 19 37A18 18 0 1 1 19 1"/></svg><svg class="plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li>
+<li><button type="button" data-target="10" data-step="5" data-done="0" data-unit="minutes"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path class="small-dark" d="M14 0A14 14 0 0 1 14 28A14 14 0 0 1 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg><span><span class="sr verb">Log</span> <span class="name">Stretch</span><span class="detail">0 of 10 minutes</span></span><span class="tick"><svg class="ring" viewBox="0 0 38 38" aria-hidden="true"><path d="M20.41 1.06A18 18 0 0 1 20.41 36.94"/><path d="M17.59 36.94A18 18 0 0 1 17.59 1.06"/></svg><svg class="plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="check" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button></li>
+</ul>
+</div>
+</div>
+
+<section id="features" class="wrap center" aria-labelledby="map-h">
+<h2 id="map-h">See how far you’ve come.</h2>
+<p>One square for every night. The brighter it is, the more you finished.</p>
+<figure class="map">
+<p id="map-alt" hidden>Example of four months of nights, September to December. Most squares are fully lit, with a few dimmer ones.</p>
+<div class="year" role="img" aria-labelledby="map-alt"><div class="half"><div class="months"><span style="grid-column:1">Sep</span><span style="grid-column:5">Oct</span><span style="grid-column:9">Nov</span><span style="grid-column:14">Dec</span></div><div class="cells"><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g2"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g2"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g2"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g2"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i class="g3"></i><i></i><i></i><i></i><i></i></div></div></div>
+<figcaption class="legend">None<i class="g0"></i><i class="g1"></i><i class="g2"></i><i class="g3"></i>Every habit</figcaption>
+</figure>
+</section>
+<hr class="rule">
+
+<div class="wrap pair">
+<section aria-labelledby="streak-h">
+<div class="show"><p class="nights">18 <small>nights</small></p>
+<ul class="week" aria-label="Example week"><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M0 0" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="0"/></svg><span aria-hidden="true">Mon</span><span class="sr">Mon: full moon</span></li><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M0 0" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="0"/></svg><span aria-hidden="true">Tue</span><span class="sr">Tue: full moon</span></li><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M0 0" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="0"/></svg><span aria-hidden="true">Wed</span><span class="sr">Wed: full moon</span></li><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M14 0A14 14 0 0 1 14 28A5.6 14 0 0 0 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg><span aria-hidden="true">Thu</span><span class="sr">Thu: tonight, 70% complete</span></li><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M14 0A14 14 0 0 1 14 28A14 14 0 0 1 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg><span aria-hidden="true">Fri</span><span class="sr">Fri: still to come</span></li><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M14 0A14 14 0 0 1 14 28A14 14 0 0 1 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg><span aria-hidden="true">Sat</span><span class="sr">Sat: still to come</span></li><li><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="14" fill="#E8EDF6"/><path d="M14 0A14 14 0 0 1 14 28A14 14 0 0 1 14 0Z" fill="#1B1F27"/><circle cx="14" cy="14" r="13.5" fill="none" stroke="#6A707C" stroke-opacity="1"/></svg><span aria-hidden="true">Sun</span><span class="sr">Sun: still to come</span></li></ul></div>
+<h2 id="streak-h">Full moons in a row.</h2>
+<p>Finish every habit due tonight and the streak grows by one.</p>
+</section>
+<section aria-labelledby="remind-h">
+<div class="show"><div class="note" role="img" aria-label="Example notification from Lunar Habits at 21:00: Tonight’s moon is waiting. Log your habits to fill it.">
+<img src="assets/icon.svg" width="44" height="44" alt=""><p><span class="note-top"><strong>Tonight’s moon is waiting</strong><span>21:00</span></span>Log your habits to fill it.</p></div></div>
+<h2 id="remind-h">One reminder a day.</h2>
+<p>Pick the time. Lunar Habits won’t send anything else.</p>
+</section>
+</div>
+<hr class="rule">
+
+<section id="private" class="wrap private" aria-labelledby="private-h">
+<h2 id="private-h">Your habits stay on your phone.</h2>
+<p>Your habits, progress and reminder settings are stored on your device. We never receive the names of your habits. There are no ads. Analytics are off unless you agree, and Lunar Habits works the same if you say no.</p>
+<p><a href="privacy.html">Read the privacy policy</a></p>
+</section>
+<hr class="rule">
+
+<section id="questions" class="wrap faq" aria-labelledby="faq-h">
+<h2 id="faq-h">Questions</h2>
+<div>
+<details><summary>Is Lunar Habits free?</summary><p>Lunar Habits needs a Moon+ subscription. New subscribers may be offered a free trial. You see the full price in the app before you agree to pay anything.</p></details>
+<details><summary>How do I cancel?</summary><p>In your Apple account’s subscription settings. Deleting the app does not cancel your subscription. Apple handles payments and <a href="https://support.apple.com/en-us/118223">refunds</a>.</p></details>
+<details><summary>Which devices does it work on?</summary><p>Lunar Habits is made for iPhone.</p></details>
+</div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+<nav aria-label="Legal"><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="cookies.html">Cookies</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use (Apple)</a></li></ul></nav>
+<p><button type="button" class="still" hidden>Pause star animation</button><span>© 2026 Maple</span></p>
+</div></footer>
+</body>
+</html>
