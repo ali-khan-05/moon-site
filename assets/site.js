@@ -305,12 +305,12 @@
       h.el.classList.toggle('done', full);
       [].forEach.call(h.segments, function (s, i) { s.classList.toggle('on', i < h.done / h.step); });
     });
-    var f = sum / habits.length, left = habits.length - done, pct = Math.round(f * 100);
-    if (left && pct === 100) pct = 99;
+    var f = sum / habits.length, left = habits.length - done;
     phase.textContent = f <= 0 ? 'New moon' : !left ? 'Full moon' : f < 0.48 ? 'Waxing crescent' : f < 0.52 ? 'First quarter' : 'Waxing gibbous';
     count.textContent = done + ' of ' + habits.length + ' complete';
-    detail.textContent = left ? pct + '% of tonight · ' + spelled[left] + (left === 1 ? ' habit' : ' habits') + ' to full moon' : 'Nothing left tonight';
-    box.querySelector('img').alt = 'The moon, ' + pct + '% lit';
+    var some = left ? spelled[left] : '';
+    detail.textContent = left ? some[0].toUpperCase() + some.slice(1) + (left === 1 ? ' habit' : ' habits') + ' to a full moon' : 'Nothing left tonight';
+    box.querySelector('img').alt = 'Tonight’s moon: ' + phase.textContent.toLowerCase();
     if (!byHand) { draw(f); return; }
     glide(f);
     // A full moon brings the night out, as it does in the app.
